@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arnav Mahale — Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .hero { position: relative; }
+
+    /* Subtle grid texture overlay */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, #ffffff04 1px, transparent 1px),
+        linear-gradient(to bottom, #ffffff04 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container { position: relative; z-index: 1; }
+
+    /* Cursor blink in mono text */
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1em;
+      background: var(--accent);
+      margin-left: 4px;
+      vertical-align: middle;
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Quick links row at bottom of hero */
+    .hero-meta {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .meta-item {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .meta-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .meta-item a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .meta-item a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">AM<span>.dev</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="page">
+    <div class="container">
+      <section class="hero">
+        <div class="hero-content">
+
+          <p class="hero-greeting">Hello, I'm</p>
+
+          <h1>Arnav<br>Mahale<span class="cursor"></span></h1>
+
+          <div class="hero-tagline">// always there for interesting work.</div>
+
+          <p class="hero-sub">
+            A developer who enjoys building things that are clean,
+            functional, and worth the time it takes to make them right.
+          </p>
+
+          <div class="hero-cta">
+            <a href="projects.html" class="btn btn-accent">View Projects</a>
+            <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="meta-item">
+              <span class="meta-dot"></span>
+              Based in India
+            </span>
+            <span class="meta-item">
+              <span class="meta-dot"></span>
+              Open to opportunities
+            </span>
+            <span class="meta-item">
+              <span class="meta-dot"></span>
+              <a href="mailto:arnav@example.com">arnav@example.com</a>
+            </span>
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <p>© 2025 Arnav Mahale. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/mahalearnav1-oss">GitHub</a>
+        <a href="https://www.linkedin.com/in/arnav-mahale-720b21392/">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

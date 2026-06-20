@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Arnav Mahale</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">AM<span>.dev</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div class="container">
+
+      <!-- PAGE HEADER -->
+      <section style="padding-bottom: 0;">
+        <span class="label">04 — Contact</span>
+        <h2>Let's work together</h2>
+      </section>
+
+      <hr class="divider" style="margin: 40px 0;" />
+
+      <section style="padding-top: 0;">
+        <div class="contact-grid">
+
+          <!-- LEFT: Info + methods -->
+          <div>
+            <div class="contact-text">
+              <p>
+                Have an interesting problem to solve? A project that needs a
+                developer who'll actually care about the details? I'm listening.
+              </p>
+              <p>
+                I'm open to freelance work, collaborations, and full-time
+                opportunities. If it sounds interesting, let's talk.
+              </p>
+            </div>
+
+            <div class="contact-methods">
+
+              <!-- Email -->
+              <a href="mailto:arnav@example.com" class="contact-method">
+                <div class="method-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div class="method-info">
+                  <span class="method-label">Email</span>
+                  <span class="method-value">mahalearnav1@gmail.com</span>
+                </div>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/mahalearnav1-oss" class="contact-method">
+                <div class="method-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                </div>
+                <div class="method-info">
+                  <span class="method-label">GitHub</span>
+                  <span class="method-value">github.com/mahalearnav1-oss</span>
+                </div>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/arnav-mahale-720b21392/" class="contact-method">
+                <div class="method-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                </div>
+                <div class="method-info">
+                  <span class="method-label">LinkedIn</span>
+                  <span class="method-value">linkedin.com/in/arnav-mahale-720b21392/</span>
+                </div>
+              </a>
+
+            </div>
+
+            <div style="margin-top: 32px; padding: 18px; background: var(--bg-2); border: 1px solid var(--border);">
+              <p style="font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px;">Response time</p>
+              <p style="font-size: 13px; color: var(--text);">Usually within 24–48 hours. No pitch decks, no fluff — just direct conversation.</p>
+            </div>
+          </div>
+
+          <!-- RIGHT: Form -->
+          <div class="contact-form-side">
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Riya / Kunal / ..." />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="you@example.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="What's this about?" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Tell me about the project, problem, or idea..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-accent" style="width: 100%; justify-content: center;">
+              Send Message
+            </button>
+
+            <p style="font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); margin-top: 12px; text-align: center; letter-spacing: 0.05em;">
+              // Form validation enabled. Your feedback helps improve my work.
+            </p>
+
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <p>© 2025 Arnav Mahale. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/mahalearnav1-oss">GitHub</a>
+        <a href="https://www.linkedin.com/in/arnav-mahale-720b21392/">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
